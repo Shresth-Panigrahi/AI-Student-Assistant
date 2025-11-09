@@ -1,0 +1,14 @@
+# Python
+venv/
+.venv/
+**/__pycache__/
+*.py[cod]
+*.ipynb_checkpoints/
+.env
+
+# Large artifacts
+models/
+data/
+*.pt
+*.pth
+*.onnx
